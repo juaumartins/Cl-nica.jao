@@ -1,0 +1,6 @@
+{
+  "name": "Sorriso Fácil",
+  "description": "Aplicativo moderno para marcação de consultas em uma clínica odontológica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
